@@ -5,7 +5,8 @@
 \setmainfont{TeX Gyre Termes}
 \setsansfont{Latin Modern Sans}
 \setmonofont{Latin Modern Mono}
-\usepackage{amsmath,amssymb,booktabs,caption,enumitem,fancyhdr,graphicx,hyperref,microtype,natbib,titlesec,xcolor}
+\usepackage[square,numbers,sort&compress]{natbib}
+\usepackage{amsmath,amssymb,booktabs,caption,enumitem,fancyhdr,graphicx,hyperref,microtype,titlesec,xcolor}
 \usepackage[most]{tcolorbox}
 
 % Zhejiang University's Qiushi Blue (Truth-Seeking Blue):
@@ -87,6 +88,11 @@
 \titleformat{\subsection}
   {\rmfamily\bfseries\fontsize{11}{13}\selectfont\color{ReportBlue}}
   {\thesubsection}{0.65em}{}
+\titleformat{\subsubsection}
+  {\rmfamily\bfseries\fontsize{10}{12}\selectfont\color{ReportBlue}}
+  {\thesubsubsection}{0.65em}{}
+\titleformat*{\paragraph}{\normalfont\normalsize\bfseries\color{ReportBlue}}
+\titleformat*{\subparagraph}{\normalfont\normalsize\bfseries\color{ReportBlue}}
 \titlespacing*{\section}{0pt}{1.8ex plus 0.5ex minus 0.2ex}{0.7ex}
 \titlespacing*{\subsection}{0pt}{1.3ex plus 0.4ex minus 0.2ex}{0.5ex}
 \captionsetup{font=small,labelfont=bf,skip=5pt}
